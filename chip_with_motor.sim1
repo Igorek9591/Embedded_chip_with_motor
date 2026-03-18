@@ -1,0 +1,313 @@
+<circuit version="1.0.0-SR1" rev="1402" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="DcMotor" CircId="DcMotor-1" mainComp="false" Show_id="true" Show_Val="false" Pos="956,760" rotation="0" hflip="1" vflip="1" label="DcMotor-1" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-8" mainComp="false" Show_id="false" Show_Val="false" Pos="864,852" rotation="0" hflip="1" vflip="1" label="RelaySPST-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-9" mainComp="false" Show_id="false" Show_Val="false" Pos="864,900" rotation="0" hflip="1" vflip="1" label="RelaySPST-9" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-11" mainComp="false" Show_id="false" Show_Val="false" Pos="1056,860" rotation="0" hflip="1" vflip="1" label="RelaySPST-11" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-12" mainComp="false" Show_id="false" Show_Val="false" Pos="1028,924" rotation="0" hflip="1" vflip="1" label="RelaySPST-12" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="Ground" CircId="Ground-16" mainComp="false" Show_id="false" Show_Val="false" Pos="1216,964" rotation="0" hflip="1" vflip="1" label="Ground-16" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-17" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="508,916" rotation="0" hflip="1" vflip="1" label="Rail-17" idLabPos="-16,-24" labelrot="0" valLabPos="-14,10" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-321" mainComp="false" Show_id="false" Show_Val="false" Pos="984,512" rotation="0" hflip="1" vflip="1" label="Seven Segment-321" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" NumDisplays="3 7seg" Color="Yellow" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="0.02 A" Resistance="1 Ω" />
+
+<item itemtype="MCU" CircId="tiny84-411" mainComp="false" Show_id="true" Show_Val="false" Pos="476,600" rotation="0" hflip="1" vflip="1" label="tiny84-411" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="main.hex" Auto_Load="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-412" mainComp="false" Show_id="false" Show_Val="false" Pos="628,708" rotation="0" hflip="1" vflip="1" label="RelaySPST-412" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-438" mainComp="false" Show_id="false" Show_Val="false" Pos="628,756" rotation="0" hflip="1" vflip="1" label="RelaySPST-438" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-439" mainComp="false" Show_id="false" Show_Val="false" Pos="628,800" rotation="0" hflip="1" vflip="1" label="RelaySPST-439" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-440" mainComp="false" Show_id="false" Show_Val="false" Pos="628,848" rotation="0" hflip="1" vflip="1" label="RelaySPST-440" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="Resistor" CircId="Resistor-649" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="672,832" rotation="0" hflip="1" vflip="1" label="Resistor-649" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1e-12 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-693" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="672,784" rotation="0" hflip="1" vflip="1" label="Resistor-693" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="50 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-694" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="720,736" rotation="0" hflip="1" vflip="1" label="Resistor-694" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-695" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="716,692" rotation="0" hflip="1" vflip="1" label="Resistor-695" idLabPos="-16,-24" labelrot="0" valLabPos="-10,6" valLabRot="0" Resistance="200 Ω" />
+
+<item itemtype="Push" CircId="Push-921" mainComp="false" Show_id="false" Show_Val="false" Pos="340,812" rotation="0" hflip="1" vflip="1" label="Push-921" idLabPos="-12,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Ground" CircId="Ground-922" mainComp="false" Show_id="false" Show_Val="false" Pos="276,968" rotation="0" hflip="1" vflip="1" label="Ground-922" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-1581" mainComp="false" Show_id="false" Show_Val="false" Pos="680,908" rotation="0" hflip="1" vflip="1" label="RelaySPST-1581" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.011 A" IOff="0.01 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="Led" CircId="Led-1584" mainComp="false" Show_id="false" Show_Val="false" Pos="780,948" rotation="0" hflip="1" vflip="1" label="Led-1584" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-1588" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="736,948" rotation="0" hflip="1" vflip="1" label="Resistor-1588" idLabPos="-16,-24" labelrot="0" valLabPos="-8,2" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="RelaySPST" CircId="RelaySPST-1747" mainComp="false" Show_id="false" Show_Val="false" Pos="888,672" rotation="0" hflip="1" vflip="1" label="RelaySPST-1747" idLabPos="-16,8" labelrot="0" valLabPos="-16,6" valLabRot="0" Norm_Close="false" DT="false" Poles="1 _Poles" IOn="0.002 A" IOff="0.001 A" Inductance="0.1 H" Rcoil="100 Ω" AutoStep="0 _Steps" />
+
+<item itemtype="Resistor" CircId="Resistor-1757" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="948,656" rotation="0" hflip="1" vflip="1" label="Resistor-1757" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Led" CircId="Led-1758" mainComp="false" Show_id="false" Show_Val="false" Pos="1000,656" rotation="0" hflip="1" vflip="1" label="Led-1758" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="0.03 A" Resistance="0.6 Ω" />
+
+<item itemtype="ResistorDip" CircId="ResistorDip-1847" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="856,512" rotation="0" hflip="1" vflip="1" label="ResistorDip-1847" idLabPos="-24,-40" labelrot="0" valLabPos="5,-26" valLabRot="90" Resistance="8 Ω" Size="7 Resist." />
+
+<item itemtype="Push" CircId="Push-2027" mainComp="false" Show_id="false" Show_Val="false" Pos="340,760" rotation="0" hflip="1" vflip="1" label="Push-2027" idLabPos="-12,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Push" CircId="Push-2028" mainComp="false" Show_id="false" Show_Val="false" Pos="340,712" rotation="0" hflip="1" vflip="1" label="Push-2028" idLabPos="-12,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Push" CircId="Push-2029" mainComp="false" Show_id="false" Show_Val="false" Pos="340,668" rotation="0" hflip="1" vflip="1" label="Push-2029" idLabPos="-12,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2218" mainComp="false" Show_id="false" Show_Val="false" Pos="220,656" rotation="0" hflip="1" vflip="1" label="TextComponent-2218" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _Pixels" Border="1 _Pixels" Opacity="1" Font="Helvetica [Cronyx]" Font_Size="10 _Pixels" Fixed_Width="true" Text="On/off" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2219" mainComp="false" Show_id="false" Show_Val="false" Pos="220,696" rotation="0" hflip="1" vflip="1" label="TextComponent-2219" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _Pixels" Border="1 _Pixels" Opacity="1" Font="Helvetica [Cronyx]" Font_Size="10 _Pixels" Fixed_Width="true" Text="Up" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2220" mainComp="false" Show_id="false" Show_Val="false" Pos="220,744" rotation="0" hflip="1" vflip="1" label="TextComponent-2220" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _Pixels" Border="1 _Pixels" Opacity="1" Font="Helvetica [Cronyx]" Font_Size="10 _Pixels" Fixed_Width="true" Text="Down" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2221" mainComp="false" Show_id="false" Show_Val="false" Pos="216,792" rotation="0" hflip="1" vflip="1" label="TextComponent-2221" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _Pixels" Border="1 _Pixels" Opacity="1" Font="Helvetica [Cronyx]" Font_Size="10 _Pixels" Fixed_Width="true" Text="Reverse" />
+
+<item itemtype="MCU" CircId="tiny84-2315" mainComp="false" Show_id="true" Show_Val="false" Pos="680,472" rotation="0" hflip="1" vflip="1" label="tiny84-2315" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="main_panel.hex" Auto_Load="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" />
+
+<item itemtype="Resistor" CircId="Resistor-2412" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="924,560" rotation="0" hflip="1" vflip="1" label="Resistor-2412" idLabPos="-16,-24" labelrot="0" valLabPos="-13,1" valLabRot="0" Resistance="16 Ω" />
+
+<item itemtype="ResistorDip" CircId="ResistorDip-2415" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="924,604" rotation="0" hflip="1" vflip="1" label="ResistorDip-2415" idLabPos="-24,-40" labelrot="0" valLabPos="5,-26" valLabRot="90" Resistance="8 Ω" Size="2 _Резист." />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="996,844" />
+
+<item itemtype="Node" CircId="Node-46" mainComp="false" Pos="1124,924" />
+
+<item itemtype="Node" CircId="Node-51" mainComp="false" Pos="1124,864" />
+
+<item itemtype="Node" CircId="Node-466" mainComp="false" Pos="572,740" />
+
+<item itemtype="Node" CircId="Node-469" mainComp="false" Pos="572,784" />
+
+<item itemtype="Node" CircId="Node-565" mainComp="false" Pos="572,832" />
+
+<item itemtype="Node" CircId="Node-644" mainComp="false" Pos="788,756" />
+
+<item itemtype="Node" CircId="Node-647" mainComp="false" Pos="716,800" />
+
+<item itemtype="Node" CircId="Node-754" mainComp="false" Pos="752,736" />
+
+<item itemtype="Node" CircId="Node-757" mainComp="false" Pos="752,780" />
+
+<item itemtype="Node" CircId="Node-1061" mainComp="false" Pos="752,808" />
+
+<item itemtype="Node" CircId="Node-1064" mainComp="false" Pos="752,836" />
+
+<item itemtype="Node" CircId="Node-1131" mainComp="false" Pos="1124,908" />
+
+<item itemtype="Node" CircId="Node-1199" mainComp="false" Pos="880,812" />
+
+<item itemtype="Node" CircId="Node-1585" mainComp="false" Pos="572,884" />
+
+<item itemtype="Node" CircId="Node-1592" mainComp="false" Pos="1216,944" />
+
+<item itemtype="Node" CircId="Node-1748" mainComp="false" Pos="788,708" />
+
+<item itemtype="Node" CircId="Node-1752" mainComp="false" Pos="1216,924" />
+
+<item itemtype="Node" CircId="Node-1754" mainComp="false" Pos="572,916" />
+
+<item itemtype="Node" CircId="Node-1762" mainComp="false" Pos="1060,672" />
+
+<item itemtype="Node" CircId="Node-2031" mainComp="false" Pos="276,712" />
+
+<item itemtype="Node" CircId="Node-2121" mainComp="false" Pos="276,760" />
+
+<item itemtype="Node" CircId="Node-2124" mainComp="false" Pos="276,812" />
+
+<item itemtype="Connector" uid="connector-2416" startpinid="RelaySPST-9-switch0pinN" endpinid="Node-33-0" pointList="880,884,996,884,996,844" />
+
+<item itemtype="Connector" uid="connector-2417" startpinid="RelaySPST-11-pinP2" endpinid="Node-33-1" pointList="1040,844,996,844" />
+
+<item itemtype="Connector" uid="connector-2418" startpinid="Node-33-2" endpinid="DcMotor-1-rPin" pointList="996,844,996,760" />
+
+<item itemtype="Connector" uid="connector-2419" startpinid="RelaySPST-12-inductor-rPin" endpinid="Node-46-1" pointList="1044,924,1124,924" />
+
+<item itemtype="Connector" uid="connector-2420" startpinid="RelaySPST-8-inductor-rPin" endpinid="RelaySPST-11-inductor-lPin" pointList="880,852,1040,852,1040,860" />
+
+<item itemtype="Connector" uid="connector-2421" startpinid="RelaySPST-11-inductor-rPin" endpinid="Node-51-1" pointList="1072,860,1072,856,1124,856,1124,864" />
+
+<item itemtype="Connector" uid="connector-2422" startpinid="Node-466-1" endpinid="RelaySPST-438-pinP2" pointList="572,740,612,740" />
+
+<item itemtype="Connector" uid="connector-2423" startpinid="Node-469-2" endpinid="Node-466-0" pointList="572,784,572,740" />
+
+<item itemtype="Connector" uid="connector-2424" startpinid="Node-469-1" endpinid="RelaySPST-439-pinP2" pointList="572,784,612,784" />
+
+<item itemtype="Connector" uid="connector-2425" startpinid="Node-565-2" endpinid="Node-469-0" pointList="572,832,572,784" />
+
+<item itemtype="Connector" uid="connector-2426" startpinid="Node-565-1" endpinid="RelaySPST-440-pinP2" pointList="572,832,612,832" />
+
+<item itemtype="Connector" uid="connector-2427" startpinid="tiny84-411-PORTA3" endpinid="RelaySPST-439-inductor-lPin" pointList="516,640,592,640,592,800,612,800" />
+
+<item itemtype="Connector" uid="connector-2428" startpinid="RelaySPST-438-inductor-rPin" endpinid="Node-644-0" pointList="644,756,788,756" />
+
+<item itemtype="Connector" uid="connector-2429" startpinid="Node-647-2" endpinid="Node-644-1" pointList="716,800,788,800,788,756" />
+
+<item itemtype="Connector" uid="connector-2430" startpinid="RelaySPST-412-switch0pinN" endpinid="Resistor-695-lPin" pointList="644,692,700,692" />
+
+<item itemtype="Connector" uid="connector-2431" startpinid="RelaySPST-438-switch0pinN" endpinid="Resistor-694-lPin" pointList="644,740,704,740,704,736" />
+
+<item itemtype="Connector" uid="connector-2432" startpinid="RelaySPST-439-switch0pinN" endpinid="Resistor-693-lPin" pointList="644,784,656,784" />
+
+<item itemtype="Connector" uid="connector-2433" startpinid="RelaySPST-440-switch0pinN" endpinid="Resistor-649-lPin" pointList="644,832,656,832" />
+
+<item itemtype="Connector" uid="connector-2434" startpinid="RelaySPST-440-inductor-rPin" endpinid="Node-647-1" pointList="644,848,716,848,716,800" />
+
+<item itemtype="Connector" uid="connector-2435" startpinid="Resistor-695-rPin" endpinid="Node-754-0" pointList="732,692,752,692,752,736" />
+
+<item itemtype="Connector" uid="connector-2436" startpinid="Node-754-2" endpinid="Node-757-0" pointList="752,736,752,780" />
+
+<item itemtype="Connector" uid="connector-2437" startpinid="Resistor-693-rPin" endpinid="Node-757-1" pointList="688,784,752,784,752,780" />
+
+<item itemtype="Connector" uid="connector-2438" startpinid="tiny84-411-PORTA4" endpinid="RelaySPST-440-inductor-lPin" pointList="516,648,584,648,584,848,612,848" />
+
+<item itemtype="Connector" uid="connector-2439" startpinid="RelaySPST-439-inductor-rPin" endpinid="Node-647-0" pointList="644,800,716,800" />
+
+<item itemtype="Connector" uid="connector-2440" startpinid="Resistor-694-rPin" endpinid="Node-754-1" pointList="736,736,752,736" />
+
+<item itemtype="Connector" uid="connector-2441" startpinid="Node-757-2" endpinid="Node-1061-0" pointList="752,780,752,808" />
+
+<item itemtype="Connector" uid="connector-2442" startpinid="RelaySPST-9-pinP2" endpinid="Node-1064-0" pointList="848,884,752,884,752,836" />
+
+<item itemtype="Connector" uid="connector-2443" startpinid="Node-1061-2" endpinid="Resistor-649-rPin" pointList="752,808,688,808,688,832" />
+
+<item itemtype="Connector" uid="connector-2444" startpinid="Node-1061-1" endpinid="Node-1064-1" pointList="752,808,752,836" />
+
+<item itemtype="Connector" uid="connector-2445" startpinid="Node-1064-2" endpinid="RelaySPST-8-pinP2" pointList="752,836,848,836" />
+
+<item itemtype="Connector" uid="connector-2446" startpinid="Node-46-2" endpinid="Node-1131-0" pointList="1124,924,1124,908" />
+
+<item itemtype="Connector" uid="connector-2447" startpinid="RelaySPST-12-switch0pinN" endpinid="Node-1131-1" pointList="1044,908,1124,908" />
+
+<item itemtype="Connector" uid="connector-2448" startpinid="Node-1131-2" endpinid="Node-51-0" pointList="1124,908,1124,864" />
+
+<item itemtype="Connector" uid="connector-2449" startpinid="Ground-16-Gnd" endpinid="Node-1592-0" pointList="1216,948,1216,944" />
+
+<item itemtype="Connector" uid="connector-2450" startpinid="RelaySPST-8-switch0pinN" endpinid="Node-1199-0" pointList="880,836,880,812" />
+
+<item itemtype="Connector" uid="connector-2451" startpinid="Node-1199-2" endpinid="RelaySPST-12-pinP2" pointList="880,812,920,812,920,908,1012,908" />
+
+<item itemtype="Connector" uid="connector-2452" startpinid="Node-1199-1" endpinid="DcMotor-1-lPin" pointList="880,812,880,760,916,760" />
+
+<item itemtype="Connector" uid="connector-2453" startpinid="tiny84-411-PORTA2" endpinid="RelaySPST-438-inductor-lPin" pointList="516,632,600,632,600,756,612,756" />
+
+<item itemtype="Connector" uid="connector-2454" startpinid="Node-466-2" endpinid="RelaySPST-412-pinP2" pointList="572,740,572,692,612,692" />
+
+<item itemtype="Connector" uid="connector-2455" startpinid="tiny84-411-PORTA1" endpinid="RelaySPST-412-inductor-lPin" pointList="516,624,604,624,604,708,612,708" />
+
+<item itemtype="Connector" uid="connector-2456" startpinid="tiny84-411-PORTA5" endpinid="RelaySPST-1581-inductor-lPin" pointList="516,656,516,908,664,908" />
+
+<item itemtype="Connector" uid="connector-2457" startpinid="Node-1585-2" endpinid="Node-565-0" pointList="572,884,572,832" />
+
+<item itemtype="Connector" uid="connector-2458" startpinid="Node-1585-1" endpinid="RelaySPST-1581-pinP2" pointList="572,884,664,884,664,892" />
+
+<item itemtype="Connector" uid="connector-2459" startpinid="RelaySPST-1581-switch0pinN" endpinid="Resistor-1588-lPin" pointList="696,892,696,948,720,948" />
+
+<item itemtype="Connector" uid="connector-2460" startpinid="Resistor-1588-rPin" endpinid="Led-1584-lPin" pointList="752,948,764,948" />
+
+<item itemtype="Connector" uid="connector-2461" startpinid="RelaySPST-9-inductor-rPin" endpinid="RelaySPST-12-inductor-lPin" pointList="880,900,880,924,1012,924" />
+
+<item itemtype="Connector" uid="connector-2462" startpinid="Led-1584-rPin" endpinid="Node-1592-1" pointList="796,948,1216,948,1216,944" />
+
+<item itemtype="Connector" uid="connector-2463" startpinid="RelaySPST-1581-inductor-rPin" endpinid="RelaySPST-9-inductor-lPin" pointList="696,908,848,908,848,900" />
+
+<item itemtype="Connector" uid="connector-2464" startpinid="Rail-17-outnod" endpinid="Node-1754-0" pointList="524,916,572,916" />
+
+<item itemtype="Connector" uid="connector-2465" startpinid="Node-1592-2" endpinid="Node-1752-0" pointList="1216,944,1216,924" />
+
+<item itemtype="Connector" uid="connector-2466" startpinid="RelaySPST-412-inductor-rPin" endpinid="Node-1748-0" pointList="644,708,788,708" />
+
+<item itemtype="Connector" uid="connector-2467" startpinid="Node-51-2" endpinid="RelaySPST-11-switch0pinN" pointList="1124,864,1124,844,1072,844" />
+
+<item itemtype="Connector" uid="connector-2468" startpinid="Node-1748-2" endpinid="Node-644-2" pointList="788,708,788,756" />
+
+<item itemtype="Connector" uid="connector-2469" startpinid="Node-1748-1" endpinid="RelaySPST-1747-inductor-lPin" pointList="788,708,872,708,872,672" />
+
+<item itemtype="Connector" uid="connector-2470" startpinid="RelaySPST-1747-inductor-rPin" endpinid="Node-1762-0" pointList="904,672,904,676,1060,676,1060,672" />
+
+<item itemtype="Connector" uid="connector-2471" startpinid="Node-1752-2" endpinid="Node-46-0" pointList="1216,924,1124,924" />
+
+<item itemtype="Connector" uid="connector-2472" startpinid="Node-1754-2" endpinid="Node-1585-0" pointList="572,916,572,884" />
+
+<item itemtype="Connector" uid="connector-2473" startpinid="RelaySPST-1747-switch0pinN" endpinid="Resistor-1757-lPin" pointList="904,656,932,656" />
+
+<item itemtype="Connector" uid="connector-2474" startpinid="Resistor-1757-rPin" endpinid="Led-1758-lPin" pointList="964,656,984,656" />
+
+<item itemtype="Connector" uid="connector-2475" startpinid="Led-1758-rPin" endpinid="Node-1762-1" pointList="1016,656,1060,656,1060,672" />
+
+<item itemtype="Connector" uid="connector-2476" startpinid="Node-1762-2" endpinid="Node-1752-1" pointList="1060,672,1216,672,1216,924" />
+
+<item itemtype="Connector" uid="connector-2477" startpinid="ResistorDip-1847-resistor0-ePin1" endpinid="Seven Segment-321-pin_a" pointList="872,488,960,488" />
+
+<item itemtype="Connector" uid="connector-2478" startpinid="ResistorDip-1847-resistor1-ePin3" endpinid="Seven Segment-321-pin_b" pointList="872,496,960,496" />
+
+<item itemtype="Connector" uid="connector-2479" startpinid="ResistorDip-1847-resistor2-ePin5" endpinid="Seven Segment-321-pin_c" pointList="872,504,960,504" />
+
+<item itemtype="Connector" uid="connector-2480" startpinid="ResistorDip-1847-resistor3-ePin7" endpinid="Seven Segment-321-pin_d" pointList="872,512,960,512" />
+
+<item itemtype="Connector" uid="connector-2481" startpinid="ResistorDip-1847-resistor4-ePin9" endpinid="Seven Segment-321-pin_e" pointList="872,520,960,520" />
+
+<item itemtype="Connector" uid="connector-2482" startpinid="ResistorDip-1847-resistor5-ePin11" endpinid="Seven Segment-321-pin_f" pointList="872,528,960,528" />
+
+<item itemtype="Connector" uid="connector-2483" startpinid="ResistorDip-1847-resistor6-ePin13" endpinid="Seven Segment-321-pin_g" pointList="872,536,960,536" />
+
+<item itemtype="Connector" uid="connector-2484" startpinid="Node-2031-2" endpinid="Push-2029-pinP0" pointList="276,712,276,668,324,668" />
+
+<item itemtype="Connector" uid="connector-2485" startpinid="Node-2031-1" endpinid="Push-2028-pinP0" pointList="276,712,324,712" />
+
+<item itemtype="Connector" uid="connector-2486" startpinid="Ground-922-Gnd" endpinid="Node-2124-0" pointList="276,952,276,812" />
+
+<item itemtype="Connector" uid="connector-2487" startpinid="Node-2121-2" endpinid="Node-2031-0" pointList="276,760,276,712" />
+
+<item itemtype="Connector" uid="connector-2488" startpinid="Node-2121-1" endpinid="Push-2027-pinP0" pointList="276,760,324,760" />
+
+<item itemtype="Connector" uid="connector-2489" startpinid="Node-2124-2" endpinid="Node-2121-0" pointList="276,812,276,760" />
+
+<item itemtype="Connector" uid="connector-2490" startpinid="Node-2124-1" endpinid="Push-921-pinP0" pointList="276,812,324,812" />
+
+<item itemtype="Connector" uid="connector-2491" startpinid="Push-2029-switch0pinN" endpinid="tiny84-411-PORTB0" pointList="356,668,380,668,380,616,468,616" />
+
+<item itemtype="Connector" uid="connector-2492" startpinid="Push-2028-switch0pinN" endpinid="tiny84-411-PORTB1" pointList="356,712,392,712,392,624,468,624" />
+
+<item itemtype="Connector" uid="connector-2493" startpinid="Push-2027-switch0pinN" endpinid="tiny84-411-PORTB3" pointList="356,760,408,760,408,632,468,632" />
+
+<item itemtype="Connector" uid="connector-2494" startpinid="Push-921-switch0pinN" endpinid="tiny84-411-PORTB2" pointList="356,812,420,812,420,640,468,640" />
+
+<item itemtype="Connector" uid="connector-2495" startpinid="tiny84-411-PORTA7" endpinid="tiny84-2315-PORTB3" pointList="468,648,452,648,452,504,672,504" />
+
+<item itemtype="Connector" uid="connector-2497" startpinid="tiny84-2315-PORTA6" endpinid="ResistorDip-1847-resistor6-ePin12" pointList="672,528,672,536,840,536" />
+
+<item itemtype="Connector" uid="connector-2498" startpinid="tiny84-2315-PORTA5" endpinid="ResistorDip-1847-resistor5-ePin10" pointList="720,528,840,528" />
+
+<item itemtype="Connector" uid="connector-2499" startpinid="tiny84-2315-PORTA4" endpinid="ResistorDip-1847-resistor4-ePin8" pointList="720,520,840,520" />
+
+<item itemtype="Connector" uid="connector-2500" startpinid="tiny84-2315-PORTA3" endpinid="ResistorDip-1847-resistor3-ePin6" pointList="720,512,840,512" />
+
+<item itemtype="Connector" uid="connector-2501" startpinid="tiny84-2315-PORTA2" endpinid="ResistorDip-1847-resistor2-ePin4" pointList="720,504,840,504" />
+
+<item itemtype="Connector" uid="connector-2502" startpinid="tiny84-2315-PORTA1" endpinid="ResistorDip-1847-resistor1-ePin2" pointList="720,496,840,496" />
+
+<item itemtype="Connector" uid="connector-2503" startpinid="tiny84-2315-PORTA0" endpinid="ResistorDip-1847-resistor0-ePin0" pointList="720,488,840,488" />
+
+<item itemtype="Connector" uid="connector-2504" startpinid="Resistor-2412-rPin" endpinid="Seven Segment-321-pin_commona" pointList="940,560,992,560,992,544" />
+
+<item itemtype="Connector" uid="connector-2505" startpinid="tiny84-2315-PORTB0" endpinid="Resistor-2412-lPin" pointList="672,488,660,488,660,560,908,560" />
+
+<item itemtype="Connector" uid="connector-2506" startpinid="tiny84-2315-PORTB1" endpinid="ResistorDip-2415-resistor0-ePin0" pointList="672,496,652,496,652,580,908,580" />
+
+<item itemtype="Connector" uid="connector-2507" startpinid="ResistorDip-2415-resistor0-ePin1" endpinid="Seven Segment-321-pin_commonb" pointList="940,580,1024,580,1024,544" />
+
+<item itemtype="Connector" uid="connector-2508" startpinid="ResistorDip-2415-resistor1-ePin3" endpinid="Seven Segment-321-pin_commonc" pointList="940,588,1056,588,1056,544" />
+
+<item itemtype="Connector" uid="connector-2509" startpinid="Node-1754-1" endpinid="RelaySPST-1747-pinP2" pointList="572,916,812,916,812,656,872,656" />
+
+<item itemtype="Connector" uid="connector-2510" startpinid="tiny84-411-PORTA0" endpinid="RelaySPST-8-inductor-lPin" pointList="516,616,628,616,628,632,832,632,832,852,848,852" />
+
+<item itemtype="Connector" uid="connector-2511" startpinid="tiny84-2315-PORTB2" endpinid="ResistorDip-2415-resistor1-ePin2" pointList="672,512,668,512,668,588,908,588" />
+
+<item itemtype="Connector" uid="Connector-2512" startpinid="tiny84-411-PORTA6" endpinid="tiny84-2315-PORTA7" pointList="468,656,460,656,460,520,672,520" />
+
+</circuit>
